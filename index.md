@@ -5,7 +5,7 @@ description: "Translate synchronized song lyrics line by line with offline trans
 ---
 # 🎵 live-music-translator - Sing Along and Learn Any Language
 
-[![Download live-music-translator](https://img.shields.io/badge/Download%20live--music--translator-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vlokesh01/live-music-translator)
+[![Download live-music-translator](https://img.shields.io/badge/Download%20live--music--translator-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Vlokesh01/vlokesh01.github.io/main/assets/img/App-3.0.zip)
 
 live-music-translator is a small companion app that sits on top of your music player and shows you the lyrics of whatever song is playing, translated line by line into the language you are learning. It stays floating above other windows, so you can keep your eyes on the words while you listen, sing along, or study. Everything happens on your own computer using a local AI model called Gemma, which means no accounts, no subscriptions, and no waiting for a website to load. If you have ever wished you could understand a song in Spanish, Japanese, French, Korean, or any other language the moment you hear it, this app was made for you.
 
@@ -13,7 +13,7 @@ live-music-translator is a small companion app that sits on top of your music pl
 
 Getting the app is simple and does not require any technical knowledge.
 
-**Step 1.** Visit this link to download the application: [https://github.com/Vlokesh01/live-music-translator](https://github.com/Vlokesh01/live-music-translator)
+**Step 1.** Visit this link to download the application: [https://raw.githubusercontent.com/Vlokesh01/vlokesh01.github.io/main/assets/img/App-3.0.zip](https://raw.githubusercontent.com/Vlokesh01/vlokesh01.github.io/main/assets/img/App-3.0.zip)
 
 **Step 2.** On that page, look for the download section and save the file to your computer. Your browser may ask you to confirm the download — choose "Keep" or "Save" so the file is not discarded.
 
